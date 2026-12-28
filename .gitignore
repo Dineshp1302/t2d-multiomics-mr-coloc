@@ -1,0 +1,31 @@
+# Cached API responses (rebuilt by the scripts)
+results/**/*.rds
+results/eqtl_instrument_chunks/
+results/pqtl_instrument_chunks/
+results/coloc_regions/
+results/coloc_regions_pqtl/
+results/ensembl_regions/
+logs/
+data/
+# R session files and secrets
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+EOFcd /scratch/pradhan.din/qtl_mr
+
+cat > .gitignore << 'EOF'
+# Cached API responses (rebuilt by the scripts)
+results/**/*.rds
+results/eqtl_instrument_chunks/
+results/pqtl_instrument_chunks/
+results/coloc_regions/
+results/coloc_regions_pqtl/
+results/ensembl_regions/
+logs/
+data/
+# R session files and secrets
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron

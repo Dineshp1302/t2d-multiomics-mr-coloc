@@ -1,0 +1,7 @@
+source,n_datasets,example_trait,author,year,pmid,consortium,max_sample_size,population
+Metabolite QTL (met-d-*),19,Acetoacetate,Borges CM,2020,,NA,115078,European
+eQTLGen cis-eQTLs (eqtl-a-*),120,ENSG00000151532,Vosa U,2018,,NA,31684,European
+ebi-a-GCST006867,1,Type 2 diabetes,Xue A,2018,30054458,NA,655666,European
+ieu-b-40,1,body mass index,"Yengo, L",2018,30124842,GIANT,681275,European
+pQTL (prot-a-*),19,Growth factor receptor-bound protein 14,Sun BB,2018,29875488,NA,3301,European
+pQTL (prot-c-*),2,MOZ,Suhre K,2019,28240269,NA,-Inf,European

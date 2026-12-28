@@ -1,0 +1,121 @@
+lead_snp,gene,eqtl_fdr,eqtl_H4,pqtl_fdr,pqtl_H4,Expression MR,Expression coloc,Protein MR,Protein coloc
+rs7903146,VTI1A,,,,,not tested,not tested,not tested,not tested
+rs7903146,TCF7L2,0.0303659122574832,6.4545081261694e-124,,,yes,no,not tested,not tested
+rs7756992,MBOAT1,0.196250936707337,,,,no,not tested,not tested,not tested
+rs7756992,E2F3,0.269737203173918,,,,no,not tested,not tested,not tested
+rs7756992,CDKAL1,8.03305250905276e-05,3.01073417761598e-57,,,yes,no,not tested,not tested
+rs10811661,MTAP,0.618252497297373,,,,no,not tested,not tested,not tested
+rs10811661,CDKN2A,0.513276783185842,,,,no,not tested,not tested,not tested
+rs10811661,CDKN2B,0.0275429995481835,4.29222679116818e-49,,,yes,no,not tested,not tested
+rs6767484,IGF2BP2,,,,,not tested,not tested,not tested,not tested
+rs6767484,TRA2B,,,,,not tested,not tested,not tested,not tested
+rs6767484,ETV5,0.0132646045545246,6.03175017527778e-51,,,yes,no,not tested,not tested
+rs6767484,DGKG,,,,,not tested,not tested,not tested,not tested
+rs6767484,MAP3K13,2.8431737872359e-06,1.81678754501599e-47,,,yes,no,not tested,not tested
+rs6767484,TMEM41A,0.254368051344261,,,,no,not tested,not tested,not tested
+rs6767484,LIPH,0.214726379471642,,,,no,not tested,not tested,not tested
+rs6767484,SENP2,0.0194520418880992,5.0276325380398e-12,,,yes,no,not tested,not tested
+rs3802177,EIF3H,0.474729211665313,,,,no,not tested,not tested,not tested
+rs3802177,UTP23,0.874065665776517,,,,no,not tested,not tested,not tested
+rs3802177,RAD21,,,,,not tested,not tested,not tested,not tested
+rs3802177,SLC30A8,,,,,not tested,not tested,not tested,not tested
+rs3802177,MED30,0.827015510098377,,,,no,not tested,not tested,not tested
+rs9928094,CHD9,0.816617937305887,,,,no,not tested,not tested,not tested
+rs9928094,RBL2,0.000220540416766882,2.37714641500026e-40,,,yes,no,not tested,not tested
+rs9928094,AKTIP,0.000209399439535601,3.76910579058409e-40,,,yes,no,not tested,not tested
+rs9928094,RPGRIP1L,,,,,not tested,not tested,not tested,not tested
+rs9928094,FTO,0.566956349353118,,,,no,not tested,not tested,not tested
+rs849135,HIBADH,0.748084833153603,,,,no,not tested,not tested,not tested
+rs849135,TAX1BP1,0.616602068581409,,,,no,not tested,not tested,not tested
+rs849135,JAZF1,0.724826388713832,,,,no,not tested,not tested,not tested
+rs849135,CREB5,,,,,not tested,not tested,not tested,not tested
+rs1111875,CPEB3,4.80583444819399e-05,4.55448964089651e-26,,,yes,no,not tested,not tested
+rs1111875,MARCH5,0.102191828843576,,,,no,not tested,not tested,not tested
+rs1111875,IDE,,,,,not tested,not tested,not tested,not tested
+rs1111875,KIF11,2.08009345432369e-32,0.883058754497885,,,yes,yes,not tested,not tested
+rs1111875,HHEX,0.286302783960726,,,,no,not tested,not tested,not tested
+rs1111875,EXOC6,0.779929756907401,,,,no,not tested,not tested,not tested
+rs1801214,EVC,0.853667636659184,,,,no,not tested,not tested,not tested
+rs1801214,CRMP1,0.748084833153603,,,,no,not tested,not tested,not tested
+rs1801214,C4orf50,,,,,not tested,not tested,not tested,not tested
+rs1801214,JAKMIP1,0.0303659122574832,8.38769513393152e-29,,,yes,no,not tested,not tested
+rs1801214,WFS1,0.0073987177189028,6.23366189825588e-19,,,yes,no,not tested,not tested
+rs1801214,MAN2B2,0.384531152144219,,,,no,not tested,not tested,not tested
+rs1801214,MRFAP1,,,,,not tested,not tested,not tested,not tested
+rs1801214,S100P,,,,,not tested,not tested,not tested,not tested
+rs1801214,MRFAP1L1,,,,,not tested,not tested,not tested,not tested
+rs1801214,BLOC1S4,,,,,not tested,not tested,not tested,not tested
+rs1801214,KIAA0232,,,,,not tested,not tested,not tested,not tested
+rs2943656,IRS1,0.483967011118185,,,,no,not tested,not tested,not tested
+rs10830963,SLC36A4,0.817601688067993,,,,no,not tested,not tested,not tested
+rs11708067,DIRC2,0.0763778933024577,,,,no,not tested,not tested,not tested
+rs11708067,PDIA5,0.874065665776517,,0.956302165815335,-Inf,no,not tested,no,not tested
+rs11708067,SEC22A,0.0255291432588178,1.66475550517017e-23,,,yes,no,not tested,not tested
+rs11708067,ADCY5,,,,,not tested,not tested,not tested,not tested
+rs11708067,PTPLB,0.543017704410755,,,,no,not tested,not tested,not tested
+rs11708067,MYLK,,,,,not tested,not tested,not tested,not tested
+rs7607777,THADA,0.0804959879492786,,,,no,not tested,not tested,not tested
+rs7607777,ZFP36L2,0.0275429995481835,2.4556236864387e-13,,,yes,no,not tested,not tested
+rs7607777,PLEKHH2,0.384531152144219,,,,no,not tested,not tested,not tested
+rs7607777,DYNC2LI1,0.655221119680736,,,,no,not tested,not tested,not tested
+rs7607777,LRPPRC,0.286302783960726,,,,no,not tested,not tested,not tested
+rs1552224,INPPL1,0.192912429194538,,,,no,not tested,not tested,not tested
+rs1552224,CLPB,0.655221119680736,,,,no,not tested,not tested,not tested
+rs1552224,PDE2A,0.240463610446428,,,,no,not tested,not tested,not tested
+rs1552224,ARAP1,1.59932001779885e-06,0.00050095379839787,,,yes,no,not tested,not tested
+rs1552224,STARD10,1.23152472893584e-06,1.64973805589823e-14,,,yes,no,not tested,not tested
+rs1552224,ATG16L2,0.261359724718515,,,,no,not tested,not tested,not tested
+rs1552224,FCHSD2,,,,,not tested,not tested,not tested,not tested
+rs1552224,P2RY2,,,,,not tested,not tested,not tested,not tested
+rs1899951,PPARG,0.153985920814874,,,,no,not tested,not tested,not tested
+rs1899951,TSEN2,0.0194520418880992,2.99929571551378e-19,,,yes,no,not tested,not tested
+rs1899951,MKRN2,0.742103609455475,,,,no,not tested,not tested,not tested
+rs1899951,RAF1,0.490603930632516,,,,no,not tested,not tested,not tested
+rs1899951,TMEM40,0.0303659122574832,5.43095526166098e-06,,,yes,no,not tested,not tested
+rs1899951,CAND2,0.991770401245345,,,,no,not tested,not tested,not tested
+rs1899951,RPL32,0.525558351350831,,,,no,not tested,not tested,not tested
+rs1359790,SPRY2,0.00628041130740223,1.02562135982423e-16,,,yes,no,not tested,not tested
+rs2796441,TLE1,0.0194520418880992,5.25465330678023e-07,,,yes,no,not tested,not tested
+rs13389219,GRB14,0.0763778933024577,,,,no,not tested,not tested,not tested
+rs13389219,COBLL1,0.0763778933024577,,,,no,not tested,not tested,not tested
+rs13389219,SLC38A11,0.0109716357703809,2.51138731092509e-17,,,yes,no,not tested,not tested
+rs13389219,SCN3A,0.794240825804204,,,,no,not tested,not tested,not tested
+rs516946,SFRP1,0.528955371025329,,0.956302165815335,-Inf,no,not tested,no,not tested
+rs516946,GOLGA7,0.269737203173918,,,,no,not tested,not tested,not tested
+rs516946,GINS4,0.655221119680736,,,,no,not tested,not tested,not tested
+rs516946,AGPAT6,0.0132646045545246,2.44978071019738e-16,,,yes,no,not tested,not tested
+rs516946,NKX6-3,0.591919296911147,,,,no,not tested,not tested,not tested
+rs516946,ANK1,3.12692720004006e-11,4.56256172302954e-08,,,yes,no,not tested,not tested
+rs516946,KAT6A,,,,,not tested,not tested,not tested,not tested
+rs516946,AP3M2,0.591919296911147,,,,no,not tested,not tested,not tested
+rs780094,UCN,,,,,not tested,not tested,not tested,not tested
+rs780094,MPV17,,,,,not tested,not tested,not tested,not tested
+rs780094,GTF3C2,,,,,not tested,not tested,not tested,not tested
+rs780094,EIF2B4,1.23152472893584e-06,2.14524929598171e-10,,,yes,no,not tested,not tested
+rs780094,SNX17,0.00033291461416254,3.91777614685565e-10,,,yes,no,not tested,not tested
+rs780094,ZNF513,,,,,not tested,not tested,not tested,not tested
+rs780094,PPM1G,0.000149484258505752,2.16692893242852e-11,,,yes,no,not tested,not tested
+rs780094,NRBP1,6.69463540607914e-07,2.01026290297113e-08,,,yes,no,not tested,not tested
+rs780094,KRTCAP3,0.000149484258505752,1.55993410673106e-10,,,yes,no,not tested,not tested
+rs780094,IFT172,0.0109716357703809,1.48788043878268e-12,,,yes,no,not tested,not tested
+rs780094,MAPRE3,0.153985920814874,,,,no,not tested,not tested,not tested
+rs780094,TMEM214,0.0763778933024577,,,,no,not tested,not tested,not tested
+rs780094,C2orf16,,,,,not tested,not tested,not tested,not tested
+rs780094,ZNF512,,,,,not tested,not tested,not tested,not tested
+rs780094,AGBL5,0.659393473901829,,,,no,not tested,not tested,not tested
+rs780094,OST4,,,,,not tested,not tested,not tested,not tested
+rs780094,CCDC121,,,,,not tested,not tested,not tested,not tested
+rs780094,GPN1,0.960085056718989,,,,no,not tested,not tested,not tested
+rs780094,EMILIN1,,,,,not tested,not tested,not tested,not tested
+rs780094,KHK,0.213755913161303,,,,no,not tested,not tested,not tested
+rs780094,CGREF1,0.0558246815754204,,,,no,not tested,not tested,not tested
+rs780094,SUPT7L,0.0073987177189028,1.41958262822617e-14,,,yes,no,not tested,not tested
+rs780094,SLC4A1AP,0.558015255340126,,,,no,not tested,not tested,not tested
+rs780094,ABHD1,0.846795741512158,,,,no,not tested,not tested,not tested
+rs780094,MRPL33,0.0683565202045866,,,,no,not tested,not tested,not tested
+rs780094,RBKS,0.0763778933024577,,,,no,not tested,not tested,not tested
+rs780094,PREB,0.0763778933024577,,,,no,not tested,not tested,not tested
+rs780094,BRE,0.874065665776517,,,,no,not tested,not tested,not tested
+rs780094,SLC5A6,0.616602068581409,,,,no,not tested,not tested,not tested
+rs780094,ATRAID,0.0347202477644782,2.13255210279424e-15,,,yes,no,not tested,not tested
+rs780094,CAD,0.269737203173918,,,,no,not tested,not tested,not tested

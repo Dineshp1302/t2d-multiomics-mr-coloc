@@ -1,0 +1,22 @@
+gene,prot_id,trait,sample_size
+CDKN2B,prot-a-496,Cyclin-dependent kinase 4 inhibitor B,3301
+TAX1BP1,prot-a-2928,Tax1-binding protein 1,3301
+TRA2B,prot-a-3095,Transformer-2 protein homolog beta,3301
+MTAP,prot-a-1959,S-methyl-5'-thioadenosine phosphorylase,3301
+IDE,prot-a-1409,Insulin-degrading enzyme,3301
+VTI1A,prot-a-3212,Vesicle transport through interaction with t-SNAREs homolog 1A,3301
+MAN2B2,prot-a-1835,Epididymis-specific alpha-mannosidase,3301
+SEC22A,prot-a-2660,Vesicle-trafficking protein SEC22a,3301
+GRB14,prot-a-1270,Growth factor receptor-bound protein 14,3301
+PDIA5,prot-a-2233,Protein disulfide-isomerase A5,3301
+LRPPRC,prot-a-1783,"Leucine-rich PPR motif-containing protein, mitochondrial",3301
+PDE2A,prot-a-2219,"cGMP-dependent 3',5'-cyclic phosphodiesterase",3301
+TMEM40,prot-a-3010,Transmembrane protein 40,3301
+CGREF1,prot-a-532,Cell growth regulator with EF hand domain protein 1,3301
+SFRP1,prot-a-2709,Secreted frizzled-related protein 1,3301
+SFRP1,prot-c-3221_54_1,SARP-2,
+KAT6A,prot-a-1607,Histone acetyltransferase KAT6A,3301
+KAT6A,prot-c-2865_77_2,MOZ,
+SNX17,prot-a-2792,Sorting nexin-17,3301
+NRBP1,prot-a-2093,Nuclear receptor-binding protein,3301
+MRPL33,prot-a-1942,"39S ribosomal protein L33, mitochondrial",3301

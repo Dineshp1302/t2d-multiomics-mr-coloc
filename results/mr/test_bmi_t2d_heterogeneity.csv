@@ -1,0 +1,3 @@
+"id.exposure","id.outcome","outcome","exposure","method","Q","Q_df","Q_pval"
+"ieu-b-40","ebi-a-GCST006867","Type 2 diabetes || id:ebi-a-GCST006867","body mass index || id:ieu-b-40","MR Egger",3063.38885539287,444,0
+"ieu-b-40","ebi-a-GCST006867","Type 2 diabetes || id:ebi-a-GCST006867","body mass index || id:ieu-b-40","Inverse variance weighted",3066.44119589074,445,0
