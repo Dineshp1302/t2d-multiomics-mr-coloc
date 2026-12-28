@@ -144,3 +144,7 @@ Blood eQTLs and plasma proteins are proxies for the tissues where many T2D varia
 ## Acknowledgements
 
 We thank the investigators of the GIANT consortium, Xue et al., the eQTLGen consortium, the INTERVAL and KORA studies, UK Biobank and Nightingale Health, and the MRC IEU OpenGWAS project for making summary statistics publicly available. Analyses were run on the Northeastern University Research Computing Explorer cluster.
+
+## Use of AI tools
+
+This project was developed with assistance from Claude (Anthropic; model Claude Opus 5.5), accessed through claude.ai in December 2026. Claude was used to help plan the writing and debugging the R scripts, troubleshoot the computing environment and draft documentation. All analyses were run by the author on the Northeastern University Explorer cluster, and the author reviewed the code, checked the results and verified the references.
