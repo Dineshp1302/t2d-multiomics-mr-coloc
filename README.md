@@ -2,6 +2,12 @@
 
 Two-sample Mendelian randomization (MR) and colocalization tracing type 2 diabetes (T2D) risk from GWAS loci to blood gene expression, plasma proteins and circulating metabolites. All data are public GWAS and QTL summary statistics accessed through the [MRC IEU OpenGWAS](https://opengwas.io) API.
 
+## Summary
+
+Most genetic risk variants for type 2 diabetes (T2D) lie outside genes, so it is often unclear which genes, proteins or metabolites carry their effects. This project traces T2D risk from the 20 strongest GWAS loci through three molecular layers (blood gene expression, plasma proteins and circulating metabolites) using two-sample Mendelian randomization (MR) and colocalization on public summary statistics from the MRC IEU OpenGWAS database.
+
+Blood expression of 31 genes was associated with T2D by MR, but only *KIF11* at the *HHEX/IDE* locus shared a causal variant with T2D; the rest reflected linkage disequilibrium rather than shared biology. Protein data were too limited to link any plasma protein to T2D. In the metabolite analysis, genetic liability to T2D raised glucose, alanine and the branched-chain amino acids and lowered HDL cholesterol and glycine, while the branched-chain amino acids showed no evidence of causing T2D. Together, the results suggest that most T2D risk variants act through tissues other than blood, such as pancreatic islets, and that raised branched-chain amino acids are mainly a consequence of T2D liability rather than a cause.
+
 ## Key findings
 
 - **Gene expression.** Blood expression of 31 of 91 testable genes at the 20 strongest T2D loci was associated with T2D by MR (FDR < 0.05), but only *KIF11* (*HHEX/IDE* locus) colocalized with the T2D signal (PP.H4 = 0.88). For the others, the top eQTL and T2D variants were in weak LD, so their MR signals reflected LD rather than shared causal variants.
